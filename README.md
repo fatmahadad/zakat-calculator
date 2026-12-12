@@ -1,5 +1,7 @@
 # Zakat Calculator — حاسبة الزكاة
 
+![zakat-calculator screenshot](screenshot.png)
+
 A zakat calculator with a nisab check (gold or silver), an Arabic interface and a clear breakdown.
 
 - **Tech:** Flutter, Dart
